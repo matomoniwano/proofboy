@@ -5,4 +5,6 @@
 - [x] Prove review and policy properties and audit axioms
 - [x] Validate the JSON boundary and SDK comparisons
 - [x] Exercise handheld controls and mock events
-- [ ] Run clean builds, lint and security review
+- [x] Run clean builds, lint and a threat-model review
+
+See [verification](docs/verification.md) for the proof boundary. Independent security audit, authenticated chain state, embedded memory bounds and production signing remain outside this milestone.

@@ -184,4 +184,3 @@ approved.
 
 Go back to inspect.
 Press X to reject.
-
