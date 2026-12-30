@@ -1,0 +1,136 @@
+[DEMO | REVIEW REQUIRED | 1/17] RECEIVED
+Review required
+
+Solana / legacy / transaction
+215 bytes
+Instructions: 1
+
+Network label: devnet
+Host supplied
+
+[DEMO | REVIEW REQUIRED | 2/17] OVERVIEW
+Selected device signer
+4vJ9JU1bJJE
+96FWSJKvHsm
+mFADCg4gpZQ
+ff4P3bkLKi
+
+Required signers: 1
+Unverified signature slots: 1
+
+[DEMO | REVIEW REQUIRED | 3/17] RECENT BLOCKHASH
+YMN9Qj5jPNp
+7j14VPcML1B
+6xGgcPWVZUG
+LFU3Mnyfaf
+
+Freshness unknown
+
+[DEMO | REVIEW REQUIRED | 4/17] SEND SOL
+Instruction 1 of 1
+System Program
+
+1.25 SOL
+
+Raw lamports
+1250000000
+
+[DEMO | REVIEW REQUIRED | 5/17] VERIFY RECIPIENT
+Instruction 1 of 1
+Static
+
+8qbHbw2BbbT
+HBW1sbeqakY
+XVKRQM8Ne7p
+LK7m6CVfeR
+Check every character
+
+[DEMO | REVIEW REQUIRED | 6/17] VERIFY SOURCE
+Instruction 1 of 1
+Static
+
+4vJ9JU1bJJE
+96FWSJKvHsm
+mFADCg4gpZQ
+ff4P3bkLKi
+Check every character
+
+[DEMO | REVIEW REQUIRED | 7/17] PROGRAM ID
+Instruction 1 of 1
+System Program
+Account #2
+11111111111
+11111111111
+1111111111
+Bytes [198..215)
+
+[DEMO | REVIEW REQUIRED | 8/17] ACCOUNT REFERENCES
+Instruction 1 of 1
+Requested permissions
+#0    Signer / Writable
+#1    Non-signer / Writable
+
+[DEMO | REVIEW REQUIRED | 9/17] INSTRUCTION DATA
+Instruction 1 of 1
+12 bytes / hex
+
+02000000807c814a00000000
+
+[DEMO | REVIEW REQUIRED | 10/17] FEE PAYER
+#0 / Static
+Requested permissions
+Signer / Writable
+
+4vJ9JU1bJJE
+96FWSJKvHsm
+mFADCg4gpZQ
+ff4P3bkLKi
+
+[DEMO | REVIEW REQUIRED | 11/17] ACCOUNT PERMISSIONS
+#1 / Static
+Requested permissions
+Non-signer / Writable
+
+8qbHbw2BbbT
+HBW1sbeqakY
+XVKRQM8Ne7p
+LK7m6CVfeR
+
+[DEMO | REVIEW REQUIRED | 12/17] ACCOUNT PERMISSIONS
+#2 / Static
+Requested permissions
+Non-signer / Readonly
+
+11111111111
+11111111111
+1111111111
+
+[DEMO | REVIEW REQUIRED | 13/17] FEES
+Requested priority fee
+Upper bound / lamports
+unknown
+
+Total network fee unknown.
+Execution is not guaranteed.
+
+[DEMO | REVIEW REQUIRED | 14/17] WARNING
+Requested actions only.
+Execution and balances unknown.
+
+[DEMO | REVIEW REQUIRED | 15/17] WARNING
+Blockhash freshness and network
+unverified.
+
+[DEMO | REVIEW REQUIRED | 16/17] WARNING
+Signature slots unverified. May
+include placeholders.
+
+[DEMO | REVIEW REQUIRED | 17/17] FINAL REVIEW
+All pages reviewed.
+
+Simulate approval?
+
+Press Enter to arm.
+
+No signature or broadcast.
+

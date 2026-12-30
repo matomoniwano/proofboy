@@ -1,0 +1,10 @@
+{
+  "cluster": "devnet",
+  "encoding": "hex",
+  "inputType": "transaction",
+  "lookupTables": [],
+  "payload": "0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010001ffff03",
+  "requestId": "excessive-vector-length",
+  "schemaVersion": 1,
+  "selectedSigner": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi"
+}

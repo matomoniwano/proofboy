@@ -1,0 +1,10 @@
+name = "proofboy"
+version = "0.1.0"
+defaultTargets = ["ProofBoy", "proofboy"]
+
+[[lean_lib]]
+name = "ProofBoy"
+
+[[lean_exe]]
+name = "proofboy"
+root = "Main"

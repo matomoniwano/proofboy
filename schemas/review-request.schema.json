@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProofBoy review request v1",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "requestId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]+$",
+      "maxLength": 64
+    },
+    "inputType": {
+      "enum": [
+        "transaction",
+        "message"
+      ]
+    },
+    "selectedSigner": {
+      "$ref": "#/$defs/publicKey"
+    },
+    "cluster": {
+      "enum": [
+        "devnet",
+        "testnet",
+        "mainnet-beta",
+        "localnet"
+      ]
+    },
+    "encoding": {
+      "const": "hex"
+    },
+    "payload": {
+      "type": "string",
+      "pattern": "^(?:[0-9a-fA-F]{2})*$",
+      "maxLength": 2464
+    },
+    "lookupTables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/table"
+      },
+      "minItems": 0,
+      "maxItems": 32
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "requestId",
+    "inputType",
+    "selectedSigner",
+    "cluster",
+    "encoding",
+    "payload",
+    "lookupTables"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "publicKey": {
+      "type": "string",
+      "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+      "maxLength": 44
+    },
+    "table": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "#/$defs/publicKey"
+        },
+        "addresses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/publicKey"
+          },
+          "minItems": 0,
+          "maxItems": 256
+        }
+      },
+      "required": [
+        "key",
+        "addresses"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

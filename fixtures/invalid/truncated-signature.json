@@ -1,0 +1,10 @@
+{
+  "cluster": "devnet",
+  "encoding": "hex",
+  "inputType": "transaction",
+  "lookupTables": [],
+  "payload": "01000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "requestId": "truncated-signature",
+  "schemaVersion": 1,
+  "selectedSigner": "4vJ9JU1bJJE96FWSJKvHsmmFADCg4gpZQff4P3bkLKi"
+}

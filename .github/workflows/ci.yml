@@ -1,0 +1,21 @@
+name: ProofBoy
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean toolchain manager
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: make build
+      - run: make lint
+      - run: make fixtures && git diff --exit-code -- fixtures
+      - run: make test
+      - run: |
+          python3 -m pip install jsonschema==4.23.0
+          python3 scripts/schemas.py
